@@ -47,10 +47,3 @@ This portfolio is fully responsive and works smoothly on:
 Implemented smooth animations to improve user experience and create a modern look.
 
 ---
-
-## 📂 Installation
-
-Clone the repository:
-
-```bash
-git clone YOUR_REPOSITORY_LINK
